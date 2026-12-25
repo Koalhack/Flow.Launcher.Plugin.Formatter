@@ -5,7 +5,7 @@
     "description": "Capitalizes the first letter of each word and lowercases the rest.",
     "author": "Community",
     "icon": "type",
-    "tags": "capitalize,capitalization,words,title case"
+    "tags": "ca,cap,capitalize,capitalization,words,title case"
   }
 **/
 
